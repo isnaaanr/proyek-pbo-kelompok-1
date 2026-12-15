@@ -1,8 +1,8 @@
 # Simulasi Robot Beroda Otonom (AMR)
 
-Proyek Akhir PBO, ditulis dengan C++17.
+Proyek Akhir PBO menggunakan C++
 
-Program ini mensimulasikan robot yang bergerak di grid 2D dari titik awal ke titik tujuan. Robot tidak tahu letak rintangan di awal. Ia baru mengetahuinya setelah sensor mendeteksi, lalu menghitung ulang jalurnya. Program dibuat untuk memperlihatkan konsep PBO: enkapsulasi, pewarisan, abstraksi, polimorfisme, serta relasi komposisi, agregasi, dan asosiasi.
+Program ini menyimulasikan robot yang bergerak di grid 2D dari titik awal ke titik tujuan. Robot tidak tahu letak rintangan di awal. Ia baru mengetahuinya setelah sensor mendeteksi, lalu menghitung ulang jalurnya. Program dibuat untuk memperlihatkan konsep PBO: enkapsulasi, pewarisan, abstraksi, polimorfisme, serta relasi komposisi, agregasi, dan asosiasi.
 
 
 ## Fitur
@@ -17,8 +17,8 @@ Program ini mensimulasikan robot yang bergerak di grid 2D dari titik awal ke tit
 ## Isi Folder
 
 ```
-include/   berkas header (.hpp): deklarasi kelas
-src/       berkas implementasi (.cpp): isi method tiap kelas
+include/   deklarasi kelas
+src/       isi method tiap kelas
 test/      Main.cpp, program utama dan skenario
 doc/       diagram kelas, urutan, alur, dan wireframe tampilan web
 ```
@@ -26,45 +26,6 @@ doc/       diagram kelas, urutan, alur, dan wireframe tampilan web
 Setiap kelas punya satu pasang berkas dengan nama sama, misalnya `include/RobotOtonom.hpp`
 dan `src/RobotOtonom.cpp`. Beberapa kelas pendek (`Aktuator`, `SensorUltrasonik`,
 `SensorLiDAR`) hanya punya `.hpp`.
-
-## Cara Build
-
-Butuh kompiler C++17, misalnya g++ atau clang++.
-
-```
-./build.sh
-```
-
-atau
-
-```
-make
-```
-
-atau langsung:
-
-```
-g++ -std=c++17 -Wall -Wextra -pedantic -O2 src/*.cpp test/Main.cpp -o out/main
-```
-
-## Cara Menjalankan
-
-```
-./out/main            # menu interaktif
-./out/main semua      # jalankan semua skenario sekaligus
-```
-
-Di Windows, jalankan `out\main.exe`.
-
-Opsi tambahan:
-
-| Opsi | Fungsi |
-|---|---|
-| `--no-color` | matikan warna di terminal |
-| `--ascii` | pakai simbol ASCII biasa (untuk terminal yang menampilkan simbol rusak) |
-| `--no-web` | jangan buat `simulasi.html` |
-
-Setiap kali skenario dijalankan, program membuat `simulasi.html`. Buka berkas itu di browser untuk memutar ulang langkah robot dan mencoba editor rintangan.
 
 ## Skenario
 
